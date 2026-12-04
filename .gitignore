@@ -1,0 +1,7 @@
+*.hi
+*.o
+*.txt
+
+# bins
+1/part1/*
+1/part2/*
